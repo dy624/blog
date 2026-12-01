@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>grid 실습</title>
+    <style>
+      .page {
+        display: grid;
+        /* column 개수와 row 개수를 지정 */
+        grid-template-columns: 100px 1fr 80px; /* column 너비를 지정 */
+        /* row 높이를 지정  */
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas:
+        /* grid-template-areas 속성은 grid의 영역을 지정하는 속성으로, 
+        각 영역에 이름을 부여하여 레이아웃을 구성할 수 있습니다. */
+          "header header header"
+          "nav main aside"
+          "footer footer footer";
+        /* 100dvh는 뷰포트 높이의 100%를 의미하며, 100vh와 유사하지만, 
+          100dvh는 브라우저의 주소창이나 툴바 등 브라우저 UI 요소를 제외한 실제 화면 높이를 기준으로 계산됩니다. 
+          따라서, 100dvh를 사용하면 브라우저 UI 요소가 화면에 표시되어도 레이아웃이 깨지지 않고, 
+          항상 화면 전체를 채우도록 보장할 수 있습니다. */
+        min-height: 100dvh;
+        gap: 10px;
+      }
+
+      .p-header {
+        grid-area: header;
+      }
+      .p-nav {
+        grid-area: nav;
+      }
+      .p-main {
+        grid-area: main;
+      }
+      .p-aside {
+        grid-area: aside;
+      }
+      .p-footer {
+        grid-area: footer;
+      }
+
+      .page > * {
+        /* 모든 자식 요소에 대한 스타일링 */
+        background: #00ff00;
+        padding: 1rem;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="p-header">헤더</header>
+      <nav class="p-nav">메뉴</nav>
+      <main class="p-main">
+        콘텐츠
+        <p>콘텐츠 예제</p>
+      </main>
+      <aside class="p-aside">광고</aside>
+      <footer class="p-footer">저작권</footer>
+    </div>
+  </body>
+</html>

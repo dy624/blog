@@ -1,0 +1,75 @@
+/*  태그 선택자 */
+body {
+  background-color: rgb(203, 202, 196);
+  font-family: "Malgun Gothic", "Apple Gothic";
+  color: rgb(20, 20, 20);
+  line-height: 1.5;
+}
+
+/*  클래스 선택자 */
+.btn {
+  /* class 는 앞에 . 을 붙임 */
+  border: none;
+  border-radius: 10px;
+  background-color: black;
+  color: cornflowerblue;
+  padding: 9px 20px;
+} /*세로 가로 */
+
+/*  자손 선택자 */
+nav a {
+  color: #1d64b0;
+  text-decoration: none;
+}
+
+/*  자식 선택자 */
+nav > ul > li {
+  display: inline-block;
+  margin: 10px auto;
+}
+
+/*  가상 클래스 */
+nav a:hover {
+  text-decoration: underline;
+  color: #ff0000;
+}
+
+.profile-body {
+  width: min(100%, 300px);
+  margin: 10px auto;
+  border: 1px solid #1f42f3;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgb(65, 162, 184);
+  text-align: center;
+  background-color: rgb(167, 167, 234);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1f42f3;
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+}
+
+/* 안에 있는 work cards 를 하려면 그 위에 있는 card-list 를 플랙스로 해야함 */
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/*  work-card 는 card-list 의 자식이므로 flex-wrap 이 적용됨 */
+.work-card {
+  /* 100px 보다 크면 줄 바꿈 */
+  flex: 1 1 100px;
+  border: 1px solid;
+  border-radius: 10px;
+  background-color: aqua;
+  text-align: center;
+  color: dimgrey;
+}

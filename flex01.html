@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex 실습 1</title>
+    <style>
+      .row {
+        /* 첫째로는 display: flex; */
+        display: flex;
+        gap: 8px;
+        /* 가로 정렬 */
+        justify-content: space-between;
+        /* 세로 정렬 */
+        align-items: center;
+        height: 200px;
+        background-color: #00ffff;
+        /* 세로 축으로 바꿈 */
+        flex-direction: row;
+      }
+
+      .row div {
+        /* 둘째로는 자식 요소에 대한 스타일링 */
+        background-color: #bfdbfe;
+        padding: 10px;
+      }
+
+      .side {
+        width: 100px;
+      }
+
+      .main {
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 자식 클래스 접근 -->
+    <div class="row">
+      <div class="side">사이드바</div>
+      <div class="main">콘텐츠</div>
+    </div>
+  </body>
+</html>
